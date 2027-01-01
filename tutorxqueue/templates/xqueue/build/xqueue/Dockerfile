@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1
-FROM docker.io/ubuntu:24.04
+FROM docker.io/ubuntu:26.04
 
 ARG DEBIAN_FRONTEND=noninteractive
 
